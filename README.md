@@ -3,8 +3,6 @@
 SpeakWise simulates how interviewers, investors, and examiners perceive your speech under high-stakes pressure.  
 It identifies trust-breaking moments, hesitation clusters, and engagement risks—translating speech patterns into decision-impact signals through context-specific evaluator perception analysis.
 
-> Live Frontend: https://speak-wise-speech-ai-coach.vercel.app/  
-> Backend API: https://speakwise-backend-yuh6.onrender.com/
 
 ---
 
